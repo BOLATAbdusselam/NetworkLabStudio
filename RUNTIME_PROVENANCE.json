@@ -1,0 +1,243 @@
+{
+  "runtime": "CPython 3.14.10 x64 Embedded",
+  "source": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-embed-amd64.zip",
+  "officialZipSha256": "90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea4159",
+  "releasePage": "https://www.python.org/downloads/release/python-31410/",
+  "nativeSignatures": [
+    {
+      "File": "libcrypto-3.dll",
+      "SHA256": "75495FE0E079AB00D49BE740D3C710A0B94E3F74F9648CB7CC9F768FC7F52319",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "D168B1A7474EF0190D23B7CABEB4482986ED73F6"
+    },
+    {
+      "File": "libffi-8.dll",
+      "SHA256": "EFF52743773EB550FCC6CE3EFC37C85724502233B6B002A35496D828BD7B280A",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "36168EE17C1A240517388540C903BB6717DD2563"
+    },
+    {
+      "File": "libssl-3.dll",
+      "SHA256": "8957182A9C385BFD9F3F790921DE2DDC614CF91F99EDBED4E9E5446A46504E32",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "D168B1A7474EF0190D23B7CABEB4482986ED73F6"
+    },
+    {
+      "File": "libtommath.dll",
+      "SHA256": "B1834C6E5A2789CFF054BAFE96D6C96DB18B3A9D72C4DF88711EF9C7C8BC45D9",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "pyexpat.pyd",
+      "SHA256": "87B0F7401749BD19BDDF8872C17965A99142928FDEFAB0B513DED9C116F3DA6B",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "python.exe",
+      "SHA256": "D718435B892DB4AD5B547D12FEC61BE7BAA7FAF7A58D857EA58053BE24C7A000",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "python3.dll",
+      "SHA256": "7BB0A7DF2D5CB829319DD8D122039843E2A762361BB5A61BB5D24CA34F4040B5",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "python314.dll",
+      "SHA256": "D8A06CC6CA3348925EA29E343E1C5C5895FE0BB433FF913E1CEE44CAF358AA6A",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "pythonw.exe",
+      "SHA256": "36392DADE900489423A15686340BF5F95A64D661D9322BB4C0E0F1D4E6A84CB7",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "select.pyd",
+      "SHA256": "0DA869C017FD3231CFC1C1E4C4BEF1BB7BF5CBA38236E6D7BF1630C3507C5A1D",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "sqlite3.dll",
+      "SHA256": "679CAC0AA7DC1F9BA3C188565884C29A954B64F8BFBCC3B0E2163EE05B492B45",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "unicodedata.pyd",
+      "SHA256": "4C4E9F9E71E299A7E0093830E79F955F2B12B4EB0A6BB45003D42256B6E5985D",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "vcruntime140.dll",
+      "SHA256": "D1F4225DF2CD877DBF130D5668A021DCE3F94118455FF5EC952061C30AFC9CE7",
+      "Status": "Valid",
+      "Subject": "CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "Thumbprint": "667BBA1E1F478221AA65DE4F75187A751B03A453"
+    },
+    {
+      "File": "vcruntime140_1.dll",
+      "SHA256": "A7146C08F89FE5B04541AB507CDB59FF7B44534D4BA3C668A426C6450A03434E",
+      "Status": "Valid",
+      "Subject": "CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "Thumbprint": "667BBA1E1F478221AA65DE4F75187A751B03A453"
+    },
+    {
+      "File": "winsound.pyd",
+      "SHA256": "DF409AB34D986E3379B55A42F88E3879F903BE7DC952CF8C066F704B69511723",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_asyncio.pyd",
+      "SHA256": "C833CFDAB82DA58163ACDADA02CDB2B92D42BC543E1B5519DBCBE4D3805A98FC",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_bz2.pyd",
+      "SHA256": "9590A3F4B7C0801CD379341D40BB89B5DC9A4E232C9498B6F3BC6B5E99D4AE7F",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_ctypes.pyd",
+      "SHA256": "ADF71D85781A2FE937FCC44C0961498E2CF30849F9863FF7B5F7510817CEA952",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_decimal.pyd",
+      "SHA256": "9605F332FB52636D77A3125ABC7E42BA22B3838DCF136D81F37FE5875CBD62D6",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_elementtree.pyd",
+      "SHA256": "77707CB19DC91EB634D70F31B21022EE4C6EA5CE834C6952BC56BA00C6FD644D",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_hashlib.pyd",
+      "SHA256": "9052A85AC9947AFBBDFDD62B0CAD7501B668E6107832CEFAA4B76377D710DAE0",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_lzma.pyd",
+      "SHA256": "9FF9F63AD79F161722106E029B4C3AFC6494848FD73F9BCC2ED5434A15C71BDE",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_multiprocessing.pyd",
+      "SHA256": "7606F4044FFC923EAC208F5BC5ACB1DEA14FE8EDF2EFE08A63E11177F4C7A016",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_overlapped.pyd",
+      "SHA256": "8F35FF35E76A2308CE0A50200FB01B55569F30952098239F7E000F3DA1393A61",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_queue.pyd",
+      "SHA256": "51A3D8E40B061DB4FC77F9A3B18E6C2F912C4EDF467E46C95AC325D35F2BE4DF",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_remote_debugging.pyd",
+      "SHA256": "D4351E7236BD94E0A3242FDB6F26B914B9629B567AB63EC5F2A3661BCC1B7041",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_socket.pyd",
+      "SHA256": "11F2ACE2A37E59BF0F2FCFCC2523307408FA2E7F0AEC561BC7531A8DB130A83C",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_sqlite3.pyd",
+      "SHA256": "33E91D0DE7924180012C86EFB17611EC589B93F90B321ED9EC3C2F4C99FAE5BE",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_ssl.pyd",
+      "SHA256": "56FDBE70896E4B3C6D4E8897FAD1D011129354172566832371289EDCA0D85A21",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_uuid.pyd",
+      "SHA256": "AD949327A9730FEEFC7F2C14DB9B1B43F4351DF1AAD3688DC1E68E4A23F7E81C",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_wmi.pyd",
+      "SHA256": "C8F6705D2DA1BE12B10050A1311B7C865FD79F11404CFAD1A70B3F8962051056",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_zoneinfo.pyd",
+      "SHA256": "CBC875A462DF36415E17C1EF182E50B541697E4D5EF9199C38737888DE4317AD",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    },
+    {
+      "File": "_zstd.pyd",
+      "SHA256": "7A7B50C580428DAF3D43C87B121988D2E8C7AF9533FA2195F1AEF8652FC2C489",
+      "Status": "Valid",
+      "Subject": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "Thumbprint": "6C435B1CAA2CA423A76C14A6693CD55644C8B4D6"
+    }
+  ],
+  "bytecodeMagic": "2b0e0d0a",
+  "applicationPublisherSigned": false,
+  "nativeBinariesModified": false,
+  "pathConfiguration": "application-local runtime/python314._pth; no site imports"
+}
